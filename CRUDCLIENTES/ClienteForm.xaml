@@ -1,0 +1,96 @@
+﻿<Window x:Class="CRUDCLIENTES.ClienteForm"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Cliente" Height="550" Width="450" 
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="50"/>
+            </Grid.RowDefinitions>
+
+            <!-- ID Cliente -->
+            <Label Grid.Row="0" Content="ID Cliente (máx 5 caracteres):*" FontWeight="Bold" Margin="0,5"/>
+            <TextBox Grid.Row="1" x:Name="txtIdCliente" MaxLength="5" Height="25" Margin="0,0,0,10"/>
+
+            <!-- Nombre Compañía -->
+            <Label Grid.Row="2" Content="Nombre Compañía:*" FontWeight="Bold" Margin="0,5"/>
+            <TextBox Grid.Row="3" x:Name="txtNombreCompania" MaxLength="100" Height="25" Margin="0,0,0,10"/>
+
+            <!-- Nombre Contacto -->
+            <Label Grid.Row="4" Content="Nombre Contacto:" Margin="0,5"/>
+            <TextBox Grid.Row="5" x:Name="txtNombreContacto" MaxLength="100" Height="25" Margin="0,0,0,10"/>
+
+            <!-- Cargo Contacto -->
+            <Label Grid.Row="6" Content="Cargo Contacto:" Margin="0,5"/>
+            <TextBox Grid.Row="7" x:Name="txtCargoContacto" MaxLength="100" Height="25" Margin="0,0,0,10"/>
+
+            <!-- Dirección -->
+            <Label Grid.Row="8" Content="Dirección:" Margin="0,5"/>
+            <TextBox Grid.Row="9" x:Name="txtDireccion" MaxLength="100" Height="25" Margin="0,0,0,10"/>
+
+            <!-- Ciudad -->
+            <Label Grid.Row="10" Content="Ciudad:" Margin="0,5"/>
+            <TextBox Grid.Row="11" x:Name="txtCiudad" MaxLength="100" Height="25" Margin="0,0,0,10"/>
+
+            <!-- Región -->
+            <Label Grid.Row="12" Content="Región:" Margin="0,5"/>
+            <TextBox Grid.Row="13" x:Name="txtRegion" MaxLength="100" Height="25" Margin="0,0,0,10"/>
+
+            <!-- Código Postal -->
+            <Label Grid.Row="14" Content="Código Postal:" Margin="0,5"/>
+            <TextBox Grid.Row="15" x:Name="txtCodPostal" MaxLength="100" Height="25" Margin="0,0,0,10"/>
+
+            <!-- País -->
+            <Label Grid.Row="16" Content="País:" Margin="0,5"/>
+            <TextBox Grid.Row="17" x:Name="txtPais" MaxLength="100" Height="25" Margin="0,0,0,10"/>
+
+            <!-- Teléfono -->
+            <Label Grid.Row="18" Content="Teléfono:" Margin="0,5"/>
+            <TextBox Grid.Row="19" x:Name="txtTelefono" MaxLength="30" Height="25" Margin="0,0,0,10"/>
+
+            <!-- Fax -->
+            <Label Grid.Row="20" Content="Fax:" Margin="0,5"/>
+            <TextBox Grid.Row="21" x:Name="txtFax" MaxLength="30" Height="25" Margin="0,0,0,10"/>
+
+            <!-- Nota -->
+            <TextBlock Grid.Row="22" Text="* Campos obligatorios" FontStyle="Italic" 
+                       Foreground="Red" Margin="0,10,0,0"/>
+
+            <!-- Botones -->
+            <StackPanel Grid.Row="23" Orientation="Horizontal" HorizontalAlignment="Center" 
+                        Margin="0,20,0,0">
+                <Button x:Name="btnGuardar" Content="Guardar" Width="90" Height="35" 
+                        Click="btnGuardar_Click" Margin="0,0,15,0" 
+                        Background="LightGreen" FontWeight="Bold"/>
+                <Button x:Name="btnCancelar" Content="Cancelar" Width="90" Height="35" 
+                        Click="btnCancelar_Click" 
+                        Background="LightCoral" FontWeight="Bold"/>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Window>
